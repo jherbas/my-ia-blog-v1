@@ -1,0 +1,94 @@
+[
+  {
+    "id": "react",
+    "tech": "react",
+    "name": "React",
+    "label": "React",
+    "color": "#087ea4",
+    "icon": "R",
+    "description": "UI declarativa, componentes, hooks, estado y renderizado en aplicaciones modernas.",
+    "links": [
+      {
+        "label": "Documentacion",
+        "url": "https://react.dev/reference/react"
+      },
+      {
+        "label": "Hooks",
+        "url": "https://react.dev/reference/react/hooks"
+      },
+      {
+        "label": "Learn React",
+        "url": "https://react.dev/learn"
+      }
+    ]
+  },
+  {
+    "id": "graphql",
+    "tech": "graphql",
+    "name": "GraphQL",
+    "label": "GraphQL",
+    "color": "#c92c8d",
+    "icon": "GQL",
+    "description": "Lenguaje de consulta para APIs, schemas tipados, resolvers y clientes eficientes.",
+    "links": [
+      {
+        "label": "Spec",
+        "url": "https://spec.graphql.org/"
+      },
+      {
+        "label": "Learn",
+        "url": "https://graphql.org/learn/"
+      },
+      {
+        "label": "GraphQL JS",
+        "url": "https://www.graphql-js.org/docs/"
+      }
+    ]
+  },
+  {
+    "id": "python",
+    "tech": "python",
+    "name": "Python",
+    "label": "Python",
+    "color": "#2f6f8f",
+    "icon": "Py",
+    "description": "Lenguaje versatil para backend, automatizacion, datos, scripting y servicios web.",
+    "links": [
+      {
+        "label": "Docs",
+        "url": "https://docs.python.org/3/"
+      },
+      {
+        "label": "Tutorial",
+        "url": "https://docs.python.org/3/tutorial/"
+      },
+      {
+        "label": "FastAPI",
+        "url": "https://fastapi.tiangolo.com/"
+      }
+    ]
+  },
+  {
+    "id": "typescript",
+    "tech": "typescript",
+    "name": "TypeScript",
+    "label": "TypeScript",
+    "color": "#3178c6",
+    "icon": "TS",
+    "description": "JavaScript con tipos estaticos para modelar dominios y refactorizar con confianza.",
+    "links": [
+      {
+        "label": "Handbook",
+        "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+      },
+      {
+        "label": "Utility Types",
+        "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html"
+      },
+      {
+        "label": "Playground",
+        "url": "https://www.typescriptlang.org/play"
+      }
+    ]
+  }
+]

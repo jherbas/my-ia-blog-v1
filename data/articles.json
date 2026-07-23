@@ -1,0 +1,74 @@
+[
+  {
+    "id": "react-componentes-escalables",
+    "title": "Componentes React que sobreviven al crecimiento",
+    "tech": "react",
+    "date": "07 Jul 2026",
+    "time": "6 min",
+    "summary": "Organiza componentes por comportamiento, estado y contrato visual para que el equipo pueda evolucionar la UI sin duplicar logica.",
+    "referenceTarget": "#referencias"
+  },
+  {
+    "id": "graphql-schema-first",
+    "title": "GraphQL: disena un schema antes de escribir resolvers",
+    "tech": "graphql",
+    "date": "03 Jul 2026",
+    "time": "7 min",
+    "summary": "Un buen schema comunica dominio, reduce endpoints accidentales y permite que frontend y backend avancen con un contrato compartido.",
+    "referenceTarget": "#referencias"
+  },
+  {
+    "id": "python-automatizacion-producto",
+    "title": "Python para automatizar tareas de producto",
+    "tech": "python",
+    "date": "04 Jul 2026",
+    "time": "5 min",
+    "summary": "Scripts pequenos pueden limpiar datos, generar reportes y validar integraciones antes de convertirlas en servicios permanentes.",
+    "referenceTarget": "#referencias"
+  },
+  {
+    "id": "typescript-generics",
+    "title": "TypeScript sin miedo a los generics",
+    "tech": "typescript",
+    "date": "28 Jun 2026",
+    "time": "8 min",
+    "summary": "Usa generics para expresar relaciones entre entradas y salidas, no para impresionar al compilador con tipos imposibles.",
+    "referenceTarget": "#referencias"
+  },
+  {
+    "id": "react-hooks-api-interna",
+    "title": "Hooks personalizados como API interna",
+    "tech": "react",
+    "date": "22 Jun 2026",
+    "time": "5 min",
+    "summary": "Un hook bien nombrado encapsula efectos, caching y errores, dejando a los componentes concentrarse en la experiencia.",
+    "referenceTarget": "#referencias"
+  },
+  {
+    "id": "graphql-observabilidad-resolvers",
+    "title": "Resolvers GraphQL con observabilidad desde el dia uno",
+    "tech": "graphql",
+    "date": "18 Jun 2026",
+    "time": "6 min",
+    "summary": "Traza latencia, errores y campos costosos para detectar problemas antes de que el cliente perciba lentitud.",
+    "referenceTarget": "#referencias"
+  },
+  {
+    "id": "python-fastapi-prototipos",
+    "title": "FastAPI como base para prototipos serios",
+    "tech": "python",
+    "date": "11 Jun 2026",
+    "time": "7 min",
+    "summary": "Combina validacion, documentacion automatica y pruebas simples para crear APIs que pueden crecer sin reescritura.",
+    "referenceTarget": "#referencias"
+  },
+  {
+    "id": "typescript-utility-types",
+    "title": "Tipos utilitarios que uso en proyectos reales",
+    "tech": "typescript",
+    "date": "02 Jun 2026",
+    "time": "6 min",
+    "summary": "Pick, Omit, Partial y Record resuelven casos cotidianos cuando se aplican con nombres claros y limites razonables.",
+    "referenceTarget": "#referencias"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "react-for-two-computers",
+    "title": "React Conf: React for Two Computers",
+    "tech": "react",
+    "provider": "youtube",
+    "youtubeId": "ozI4V_29fj4",
+    "watchUrl": "https://www.youtube.com/watch?v=ozI4V_29fj4",
+    "embedUrl": "https://www.youtube.com/embed/ozI4V_29fj4",
+    "description": "Contexto moderno sobre el modelo mental de React y su evolucion."
+  },
+  {
+    "id": "graphql-documentary",
+    "title": "GraphQL: The Documentary",
+    "tech": "graphql",
+    "provider": "youtube",
+    "youtubeId": "783ccP__No8",
+    "watchUrl": "https://www.youtube.com/watch?v=783ccP__No8",
+    "embedUrl": "https://www.youtube.com/embed/783ccP__No8",
+    "description": "Historia y motivaciones del ecosistema GraphQL desde sus origenes."
+  },
+  {
+    "id": "python-beginners",
+    "title": "Python Tutorial for Beginners",
+    "tech": "python",
+    "provider": "youtube",
+    "youtubeId": "kqtD5dpn9C8",
+    "watchUrl": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
+    "embedUrl": "https://www.youtube.com/embed/kqtD5dpn9C8",
+    "description": "Recorrido practico para reforzar bases del lenguaje y sintaxis."
+  },
+  {
+    "id": "typescript-beginners",
+    "title": "TypeScript Course for Beginners",
+    "tech": "typescript",
+    "provider": "youtube",
+    "youtubeId": "BwuLxPH8IDs",
+    "watchUrl": "https://www.youtube.com/watch?v=BwuLxPH8IDs",
+    "embedUrl": "https://www.youtube.com/embed/BwuLxPH8IDs",
+    "description": "Fundamentos de tipos, interfaces y uso con JavaScript moderno."
+  },
+  {
+    "id": "react-hooks-crash-course",
+    "title": "React Hooks Crash Course",
+    "tech": "react",
+    "provider": "youtube",
+    "youtubeId": "TNhaISOUy6Q",
+    "watchUrl": "https://www.youtube.com/watch?v=TNhaISOUy6Q",
+    "embedUrl": "https://www.youtube.com/embed/TNhaISOUy6Q",
+    "description": "Repaso compacto de useState, useEffect y hooks personalizados."
+  },
+  {
+    "id": "graphql-full-course",
+    "title": "GraphQL Full Course",
+    "tech": "graphql",
+    "provider": "youtube",
+    "youtubeId": "ed8SzALpx1Q",
+    "watchUrl": "https://www.youtube.com/watch?v=ed8SzALpx1Q",
+    "embedUrl": "https://www.youtube.com/embed/ed8SzALpx1Q",
+    "description": "Conceptos base para consultas, mutations, schemas y resolvers."
+  }
+]

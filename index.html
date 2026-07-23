@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jhonny Herbas | Blog de Desarrollo</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#inicio" aria-label="Inicio del blog">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span>Jhonny.dev</span>
+        </a>
+        <nav class="nav-links" aria-label="Navegacion principal">
+          <a href="#articulos">Articulos</a>
+          <a href="#referencias">APIs</a>
+          <a href="#videos">Videos</a>
+          <a href="#sobre-mi">Sobre mi</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div>
+          <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Blog tecnico para construir mejor software</p>
+          <h1>Jhonny Herbas Velasco, Software Engineer</h1>
+          <p class="hero-copy">Notas practicas, referencias de APIs y recursos curados sobre React, GraphQL, Python y TypeScript para pasar de idea a producto con fundamentos solidos.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#articulos">Leer articulos</a>
+            <a class="button button-secondary" href="#referencias">Ver referencias</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Fragmento de codigo destacado">
+          <div class="terminal-top" aria-hidden="true">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <pre class="code-sample"><span class="comment">// roadmap.ts</span>
+<span class="keyword">const</span> stack = [<span class="value">"React"</span>, <span class="value">"GraphQL"</span>, <span class="value">"Python"</span>, <span class="value">"TypeScript"</span>];
+
+<span class="keyword">export async function</span> buildBlog() {
+  <span class="keyword">return</span> {
+    posts: <span class="value">"aprendizaje aplicado"</span>,
+    apis: <span class="value">"documentacion esencial"</span>,
+    videos: <span class="value">"referencias para profundizar"</span>
+  };
+}</pre>
+        </aside>
+      </div>
+    </section>
+
+    <main>
+      <section class="toolbar" aria-label="Busqueda y filtros">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input id="searchInput" type="search" placeholder="Buscar por tema, tecnologia o concepto..." autocomplete="off">
+        </label>
+        <div class="filters" id="filters" aria-label="Filtrar por tecnologia"></div>
+      </section>
+
+      <section id="articulos" aria-labelledby="articulos-title">
+        <div class="section-head">
+          <div>
+            <h2 id="articulos-title">Articulos recientes</h2>
+            <p>Guias breves para arquitectura frontend, APIs, automatizacion backend y tipado mantenible.</p>
+          </div>
+          <span class="count" id="articleCount">0 articulos</span>
+        </div>
+        <div class="grid article-grid" id="articleGrid"></div>
+        <p class="empty" id="emptyState">No encontre articulos para esa busqueda. Prueba con otro termino o limpia los filtros.</p>
+      </section>
+
+      <section id="referencias" aria-labelledby="referencias-title">
+        <div class="section-head">
+          <div>
+            <h2 id="referencias-title">Referencias de APIs</h2>
+            <p>Enlaces directos a documentacion oficial y conceptos que conviene tener a mano mientras desarrollas.</p>
+          </div>
+        </div>
+        <div class="grid reference-grid" id="referenceGrid"></div>
+      </section>
+
+      <section id="videos" aria-labelledby="videos-title">
+        <div class="section-head">
+          <div>
+            <h2 id="videos-title">Videos de YouTube</h2>
+            <p>Charlas y cursos introductorios seleccionados para complementar lectura, practica y revision tecnica.</p>
+          </div>
+        </div>
+        <div class="grid video-grid" id="videoGrid"></div>
+      </section>
+
+      <section class="profile" id="sobre-mi" aria-label="Sobre mi">
+        <div class="profile-card">
+          <h2>Sobre este blog</h2>
+          <p>Este espacio esta pensado como bitacora de desarrollo: decisiones tecnicas, patrones que funcionan en proyectos reales, errores comunes y recursos para seguir aprendiendo sin perderse en veinte pestanas.</p>
+          <div class="stack-list" aria-label="Temas principales">
+            <span>Frontend moderno</span>
+            <span>APIs escalables</span>
+            <span>Automatizacion</span>
+            <span>Arquitectura limpia</span>
+            <span>Testing</span>
+          </div>
+        </div>
+        <div class="profile-card newsletter">
+          <h2>Recibe nuevas notas</h2>
+          <p>Guarda tu correo para recibir resumenes tecnicos y enlaces de referencia. El formulario queda listo para conectar con tu backend o proveedor favorito.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" name="email" placeholder="tu@email.com" aria-label="Correo electronico" required>
+            <button class="button button-primary" type="submit">Suscribirme</button>
+          </form>
+          <p id="formMessage" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <span>© 2026 Jhonny Herbas. Blog de desarrollo de software.</span>
+        <span>React · GraphQL · Python · TypeScript</span>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
